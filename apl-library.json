@@ -1,20 +1,20 @@
 {
-  "name": "readabilipy",
-  "package": "readabilipy",
-  "version": "1.0.0",
-  "title": "مكتبة readabilipy — مكتبة readabilipy للغة APL للغة APL",
-  "description": "مكتبة readabilipy للغة APL. كلمات عربية للغة APL تلف حزمة readabilipy.",
-  "entry": "readabilipy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "readabilipy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "readabilipy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-readabilipy"
+ "name": "readabilipy",
+ "package": "readabilipy",
+ "version": "1.0.0",
+ "title": "مكتبة readabilipy للغة APL",
+ "description": "مكتبة readabilipy للغة APL. كلمات عربية للغة APL تلف حزمة readabilipy.",
+ "entry": "readabilipy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "readabilipy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "readabilipy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-readabilipy"
 }
