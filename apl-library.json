@@ -3,7 +3,7 @@
  "package": "readabilipy",
  "version": "1.0.0",
  "title": "مكتبة readabilipy للغة APL",
- "description": "مكتبة readabilipy للغة APL. كلمات عربية للغة APL تلف حزمة readabilipy.",
+ "description": "استخراج المحتوى المقروء من صفحات الويب بأسماء عربية: العناصر والتواريخ.",
  "entry": "readabilipy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
